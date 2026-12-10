@@ -1,0 +1,2 @@
+Josh,Beagle,3,25.0
+Bella,Golden Retriever,5,62.5

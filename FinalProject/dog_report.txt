@@ -1,0 +1,7 @@
+Dog Rescue - Dog Report
+
+#   Name        Breed                 Age    Weight
+---------------------------------------------------
+1   Josh        Beagle                  3      25.0
+2   Bella       Golden Retriever        5      62.5
+Total dogs: 2
