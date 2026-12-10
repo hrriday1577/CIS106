@@ -1,0 +1,4 @@
+Last Name      Credits  Code       Tuition
+------------------------------------------
+Patel               12     I      3,000.00
+Smith               10     O      5,500.00
